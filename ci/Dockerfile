@@ -12,6 +12,7 @@ RUN apt-get update \
        git \
        gettext \
        graphviz \
+       libgvplugin-neato-layout \
        imagemagick \
        make \
        lmodern \
